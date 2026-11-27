@@ -1,0 +1,25 @@
+Hive Guardians — Game Info (English)
+===================================
+
+Title:
+Hive Guardians — Meadow Defense
+
+Category:
+Arcade (Action Shooter · Defense · Wave Survival · 2D Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Arcade, Action Shooter, Defense Game, Wave Survival, 2D Cartoon, Single-player, Aim-and-Shoot, Boss Battles, Power-Up Drops, Combo Multiplier, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Keyboard Controls, Mouse Controls, Touch Controls, Family Friendly
+
+Short Description:
+Hive Guardians is a cartoon arcade defense game. Guard the meadow hive with a sunflower honey-cannon: roll it along the flower field, sling sticky honey blobs at wasp raiders, intercept thorn bombs, catch dandelion drops for power-ups, and face Queen Vespera in epic boss waves. 9 escalating waves with 3 boss duels and a grand finale, combo heat up to ×5, six power-up types parachuting down on dandelion seeds. Free in your browser, no download, no install.
+
+How to Play:
+The Vespera swarm raids the meadow every dusk, and you're the hive's last gunner. Move the sunflower cannon left and right with A and D or the arrow keys (or drag along the bottom half of the screen on mobile). Aim by moving your pointer — the barrel follows wherever you point. Click, tap or hit SPACE to fire a quick honey blob straight at the cursor.
+
+Two firing modes cover different targets. A tap-shot is a single sticky honey blob: perfect for popping wasp scouts in one hit. Hold for at least 0.38 seconds to charge a splash bomb — it costs 3 honey, but it's the only thing that cracks armored beetle brutes in one blast, and its splash radius saves you when enemies stack up. Hornets also lob thorn bombs at your cannon; those have to be intercepted mid-air before they shake the cannon apart.
+
+The combo heat system rewards a fast hand. Score hits within 2.6 seconds of each other to stoke the combo meter; the multiplier climbs up to ×5, and everything you earn during that window — points, honey, drops — is multiplied. The meter cools fast, so the scoring line is thinning the sky continuously rather than pausing between kills.
+
+Supply drops drift down on dandelion parachutes. Catch them before they hit the ground: nectar refills your honey ammo, petal shields absorb incoming blasts, royal jelly grants extra lives, sun seeds add time to the wave, golden pollen pays big points, and double honey doubles every shot you fire for a window. The drop timing is what turns a messy wave into a high-score run.
+
+Every third wave, Queen Vespera herself descends. She rains thorn bombs, summons her escort guards, and dive-bombs your position — melt her crown to save the hive. Waves 3 and 6 are boss duels, and wave 9 is the grand finale with everything she's got. The art is hand-crafted vector cartoon (flower meadow, bee village, wasp raiders, Queen Vespera), the music and sound effects are fully synthesized, and the whole thing runs offline once loaded. Move, aim, fire, and hold the meadow.
